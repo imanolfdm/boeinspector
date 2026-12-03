@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "BOE Inspector",
+  "version": "0.1.0",
+  "identifier": "com.imanolfdm.boeinspector",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "BOE Inspector — Leyes y Decretos",
+        "width": 1280,
+        "height": 840,
+        "minWidth": 960,
+        "minHeight": 640
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "publisher": "imanolfdm",
+    "copyright": "Copyright © 2026 imanolfdm",
+    "category": "Reference",
+    "shortDescription": "Lector y analizador simplificado del BOE",
+    "longDescription": "BOE Inspector descarga las disposiciones generales del Boletín Oficial del Estado, las resume en lenguaje llano y permite consultarlas y analizarlas con un agente OpenCode embebido.",
+    "licenseFile": "../LICENSE",
+    "resources": {
+      "../LICENSE": "LICENSE",
+      "../THIRD_PARTY_NOTICES.md": "THIRD_PARTY_NOTICES.md",
+      "../LICENSES": "LICENSES"
+    },
+    "externalBin": [
+      "binaries/boeinspector-opencode"
+    ]
+  }
+}
